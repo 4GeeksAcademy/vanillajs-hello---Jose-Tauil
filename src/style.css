@@ -1,5 +1,18 @@
-@import "bootstrap/dist/css/bootstrap.min.css";
+body {
+  background-color: white;
+  font-family: Georgia, "Times New Roman", serif;
+  margin: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  text-align: center;
+}
+.title {
+  font-size: 40px;
+  margin-bottom: 30px;
+}
 
-body{
-    background: white;
+#excuse {
+  font-size: 40px;
 }

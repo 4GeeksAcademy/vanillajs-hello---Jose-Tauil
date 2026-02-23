@@ -1,11 +1,21 @@
-import "bootstrap";
-import "./style.css";
+window.onload = function () {
 
+    let who = ['A monkey','A ninja','A robot','An alien'];
+    let action = ['ate','lost', 'ruined','hid'];
+    let what = ['my phone','my homework','my laptop','my backpack'];
+    let when = ['before class','last night','this morning','during lunch'];
 
-import "./assets/img/rigo-baby.jpg";
-import "./assets/img/4geeks.ico";
+        function randomElement(array) {
+        return array[Math.floor(Math.random() * array.length)];
+    }
 
-window.onload = function() {
-  //write your code here
-  console.log("Hello Rigo from the console!");
+        let excuse = 
+                randomElement(who) + " " +
+                randomElement(action) + " " +
+                randomElement(what) + " " +
+                randomElement(when);
+
+    document.getElementById("excuse").innerHTML = excuse;
 };
+
+    
